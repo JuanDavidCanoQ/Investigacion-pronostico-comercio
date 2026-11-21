@@ -1,0 +1,337 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title data-i18n="meta.title">¿Qué tan pronosticables son las ventas minoristas en Colombia? · Cuadernos de Investigación Sectorial</title>
+<meta name="description" content="Estudio empírico con la Encuesta Mensual de Comercio del DANE: cuánto se equivoca un pronóstico de ventas minoristas a uno, tres y doce meses, si los modelos estadísticos le ganan a repetir el mismo mes del año anterior y qué efectos del calendario colombiano conviene modelar." data-i18n-attr="content:meta.desc">
+<meta name="author" content="Juan David Cano">
+<meta property="og:type" content="article"><meta property="og:title" content="¿Qué tan pronosticables son las ventas minoristas en Colombia? · Cuadernos de Investigación Sectorial" data-i18n-attr="content:meta.title">
+<meta property="og:description" content="Estudio empírico con la Encuesta Mensual de Comercio del DANE: cuánto se equivoca un pronóstico de ventas minoristas a uno, tres y doce meses, si los modelos estadísticos le ganan a repetir el mismo mes del año anterior y qué efectos del calendario colombiano conviene modelar." data-i18n-attr="content:meta.desc">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===== JDC-BASE v1 · INICIO · copiar idéntico desde SISTEMA-DISENO §9; no editar en la página ===== */
+:root{
+  --ink:#F4F6FB; --panel:#FFFFFF; --panel-2:#EEF2F9;
+  --line:#E1E7F0; --line-strong:#C7D1E0;
+  --text:#1B2233; --text-dim:#5A6478; --text-faint:#7C859A;
+  --grad-a:#6E8CF5; --grad-b:#5FC1E8;
+  --grad:linear-gradient(135deg,var(--grad-a),var(--grad-b));
+  --orange:#DD6B20; --orange-fill:#F2994A;
+  --mint:#0F9D6E; --mint-soft:#E1F5EC;
+  --violet:#7C6CF0; --rose:#E2649B; --cyan:#2BB3D6; --gold:#D9A227;
+  --red:#D6432E;
+  --on-grad:#FFFFFF;
+  --nav-bg:rgba(244,246,251,0.86);
+  --shadow:0 1px 2px rgba(27,34,51,.05),0 10px 28px rgba(70,110,220,.08);
+  --shadow-hover:0 4px 14px rgba(27,34,51,.08),0 18px 40px rgba(70,110,220,.14);
+  --shadow-accent:0 6px 18px rgba(70,110,220,.25);
+  --shadow-pop:0 20px 60px rgba(0,0,0,.5);
+  --scrim:rgba(5,9,18,.8);
+  --mono:'JetBrains Mono',monospace; --sans:'Manrope',sans-serif;
+  /* Escala de tipografía (únicos tamaños permitidos) */
+  --fs-label:11px; --fs-small:12.5px; --fs-ui:13.5px; --fs-body:15px;
+  --fs-lead:17px; --fs-h3:15.5px; --fs-h2:20px; --fs-display:30px;
+  --fs-h1:clamp(30px,3.6vw,40px);
+  /* Radios (únicos permitidos, además de 50% para círculos) */
+  --r-xs:2px; --r-sm:8px; --r-md:14px; --r-lg:20px; --r-pill:999px;
+  /* Medidas de la estructura */
+  --nav-h:64px; --band-h:52px; --band-gap:10px; --maxw:1180px; --gutter:24px;
+}
+body.theme-dark{
+  --ink:#0B1120; --panel:#131C2E; --panel-2:#1A2438;
+  --line:#25324A; --line-strong:#374863;
+  --text:#E8EDF7; --text-dim:#A7B2C7; --text-faint:#7C8AA3;
+  --grad-a:#8FA8FF; --grad-b:#7FD4F2;
+  --orange:#F2994A; --orange-fill:#F2994A;
+  --mint:#34D399; --mint-soft:#173327;
+  --violet:#A78BFA; --rose:#F48FB6; --cyan:#5FD5F0; --gold:#F0C05A;
+  --red:#F17161;
+  --nav-bg:rgba(11,17,32,0.88);
+  --shadow:0 1px 2px rgba(0,0,0,.25),0 10px 28px rgba(0,0,0,.35);
+  --shadow-hover:0 4px 16px rgba(0,0,0,.32),0 20px 44px rgba(120,170,240,.18);
+}
+
+/* --- Base --- */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip;scroll-padding-top:calc(var(--nav-h) + var(--band-gap) + var(--band-h) + 12px)}
+html,body{margin:0;padding:0}
+body{background:var(--ink);color:var(--text);font-family:var(--sans);font-size:var(--fs-body);line-height:1.6;
+  -webkit-font-smoothing:antialiased;min-height:100vh;position:relative;transition:background .25s ease,color .25s ease}
+:focus-visible{outline:2px solid var(--grad-a);outline-offset:2px}
+
+/* --- Fondo: difuminados + halo del cursor + partículas --- */
+body::before{content:"";position:fixed;inset:0;z-index:-3;pointer-events:none;background:
+  radial-gradient(620px circle at 12% 8%,color-mix(in srgb,var(--grad-a) 13%,transparent),transparent 62%),
+  radial-gradient(560px circle at 88% 18%,color-mix(in srgb,var(--grad-b) 11%,transparent),transparent 62%),
+  radial-gradient(520px circle at 70% 82%,color-mix(in srgb,var(--mint) 7%,transparent),transparent 60%),
+  radial-gradient(480px circle at 20% 92%,color-mix(in srgb,var(--orange-fill) 6%,transparent),transparent 60%)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--grad-b) 6%,transparent),transparent 70%)}
+.particles-bg{position:fixed;inset:0;z-index:-2;pointer-events:none}
+.scroll-progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--grad);z-index:300;transition:width .08s linear}
+
+/* --- Barra superior --- */
+.topnav{position:sticky;top:0;z-index:200;height:var(--nav-h);background:var(--nav-bg);
+  backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);
+  border-bottom:1px solid var(--line)}
+.topnav-inner{max-width:var(--maxw);height:100%;margin:0 auto;padding:0 var(--gutter);
+  display:flex;align-items:center;gap:18px}
+.brand-block{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text);min-width:0}
+.brand-mark{width:32px;height:32px;position:relative;flex:none;display:flex;align-items:center;justify-content:center}
+.brand-mark .ring{position:absolute;inset:0;border-radius:50%;border:1px solid var(--line)}
+.brand-mark .core{width:11px;height:11px;border-radius:50%;background:var(--grad);
+  box-shadow:0 0 14px color-mix(in srgb,var(--grad-b) 60%,transparent)}
+.brand-mark .orbit{position:absolute;inset:0;animation:jdcOrbit 5.5s linear infinite}
+.brand-mark .orbit i{position:absolute;top:-2px;left:50%;margin-left:-2.5px;width:5px;height:5px;border-radius:50%;
+  background:var(--grad-b);box-shadow:0 0 8px var(--grad-b)}
+@keyframes jdcOrbit{to{transform:rotate(360deg)}}
+.brand-name{font-family:var(--mono);font-size:var(--fs-small);font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--grad-a);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav-right{margin-left:auto;display:flex;align-items:center;gap:14px}
+.nav-links{display:flex;align-items:center;gap:20px}
+.nav-links a{font-size:var(--fs-ui);font-weight:500;color:var(--text-dim);text-decoration:none;white-space:nowrap}
+.nav-links a:hover{color:var(--grad-a)}
+.lang-toggle{display:flex;align-items:center;gap:2px;padding:3px;border:1px solid var(--line);border-radius:var(--r-pill);
+  background:var(--panel);flex-shrink:0}
+.lang-toggle button{font-family:var(--mono);font-size:var(--fs-label);font-weight:700;padding:6px 11px;border:none;
+  border-radius:var(--r-pill);background:none;color:var(--text-faint);cursor:pointer}
+.lang-toggle button.active{background:var(--grad);color:var(--on-grad)}
+.theme-toggle{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--text);
+  font-size:var(--fs-body);cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.theme-toggle:hover{border-color:var(--grad-a)}
+.nav-burger{display:none;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--panel);
+  cursor:pointer;align-items:center;justify-content:center;flex-shrink:0;padding:0}
+.nav-burger span,.nav-burger span::before,.nav-burger span::after{display:block;width:16px;height:1.6px;background:var(--text);
+  border-radius:var(--r-xs);position:relative;transition:transform .2s ease,opacity .2s ease}
+.nav-burger span::before,.nav-burger span::after{content:"";position:absolute;left:0}
+.nav-burger span::before{top:-5px}.nav-burger span::after{top:5px}
+.nav-burger[aria-expanded="true"] span{background:transparent}
+.nav-burger[aria-expanded="true"] span::before{transform:translateY(5px) rotate(45deg)}
+.nav-burger[aria-expanded="true"] span::after{transform:translateY(-5px) rotate(-45deg)}
+
+/* --- Contenedor y barra de sección fija ---
+   Tarjeta separada de la barra superior por --band-gap; lo que pasa por ese espacio se ve difuminado
+   (::before = velo de ancho completo). El fondo de la tarjeta va en ::after para que los dos desenfoques
+   vean el contenido de atrás (un desenfoque dentro de otro no lo ve). */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 var(--gutter) 80px;position:relative;z-index:1}
+.sec-head{position:sticky;top:calc(var(--nav-h) + var(--band-gap));z-index:150;min-height:var(--band-h);
+  margin:0 0 18px;padding:0 18px;display:flex;align-items:center;gap:14px}
+.sec-head::after{content:"";position:absolute;inset:0;z-index:-1;border-radius:var(--r-md);border:1px solid var(--line);
+  background:color-mix(in srgb,var(--panel) 94%,transparent);box-shadow:var(--shadow);
+  backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%)}
+.sec-head::before{content:"";position:absolute;z-index:-2;left:calc(50% - 50vw);right:calc(50% - 50vw);
+  bottom:100%;height:calc(var(--band-gap) + 1px);pointer-events:none;
+  background:color-mix(in srgb,var(--ink) 55%,transparent);
+  backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%)}
+.sec-num{font-family:var(--mono);font-size:var(--fs-ui);font-weight:700;color:var(--sec-accent,var(--grad-a))}
+.sec-title{margin:0;font-size:var(--fs-h2);font-weight:800;line-height:1.25}
+.sec-kicker{font-family:var(--mono);font-size:var(--fs-label);letter-spacing:.14em;text-transform:uppercase;color:var(--text-faint);
+  position:relative;padding-left:13px}
+.sec-kicker::before{content:"";position:absolute;left:0;top:1px;bottom:1px;width:3px;border-radius:var(--r-xs);background:var(--sec-accent,var(--grad-a))}
+.sec-intro{font-size:var(--fs-small);line-height:1.6;color:var(--text-faint);margin:-6px 0 16px;max-width:620px}
+
+/* --- Rejilla y tarjetas --- */
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;align-items:stretch}
+.c-3{grid-column:span 3}.c-4{grid-column:span 4}.c-5{grid-column:span 5}.c-6{grid-column:span 6}
+.c-7{grid-column:span 7}.c-8{grid-column:span 8}.c-12{grid-column:span 12}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow);
+  padding:24px 26px;position:relative;overflow:hidden;transition:transform .18s ease,box-shadow .18s ease}
+.panel:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+
+/* --- Botones y píldoras --- */
+.btn{font-family:var(--sans);font-size:var(--fs-ui);font-weight:600;padding:10px 18px;border-radius:var(--r-pill);
+  border:1px solid var(--line);background:var(--panel-2);color:var(--text);cursor:pointer;text-decoration:none;
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  transition:border-color .15s ease,transform .15s ease,filter .15s ease}
+.btn:hover{border-color:var(--grad-a);color:var(--grad-a);transform:translateY(-1px)}
+.btn.primary{background:var(--grad);border-color:transparent;color:var(--on-grad);box-shadow:var(--shadow-accent)}
+.btn.primary:hover{color:var(--on-grad);filter:brightness(1.07)}
+.pill{font-family:var(--mono);font-size:var(--fs-label);letter-spacing:.04em;text-transform:uppercase;padding:4px 9px;
+  border-radius:var(--r-pill);white-space:nowrap;color:var(--mint);background:var(--mint-soft);
+  border:1px solid color-mix(in srgb,var(--mint) 40%,transparent)}
+
+/* --- Pie --- */
+.site-foot{position:relative;z-index:1;border-top:1px solid var(--line);padding:28px var(--gutter);text-align:center;
+  font-size:var(--fs-small);color:var(--text-faint)}
+.site-foot a{color:var(--grad-a);font-weight:700;text-decoration:none}
+
+/* --- Aparición al hacer scroll --- */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .5s ease,transform .5s ease}
+.reveal.visible{opacity:1;transform:none}
+
+/* --- Celular --- */
+@media (max-width:760px){
+  :root{--gutter:16px}
+  .nav-burger{display:flex}
+  .nav-links{display:none;position:absolute;top:var(--nav-h);left:0;right:0;flex-direction:column;align-items:stretch;gap:0;
+    background:var(--nav-bg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);padding:8px var(--gutter) 16px}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:13px 4px;border-bottom:1px solid var(--line);font-size:var(--fs-ui)}
+  .nav-links a:last-child{border-bottom:none}
+  .nav-right{gap:10px}
+  .c-3,.c-4,.c-5,.c-6,.c-7,.c-8{grid-column:span 12}
+  .sec-title{font-size:var(--fs-lead)}
+}
+@media (max-width:520px){ .brand-name{display:none} }
+
+/* --- Movimiento reducido --- */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .brand-mark .orbit{animation:none}
+  .reveal{opacity:1;transform:none;transition:none}
+  .panel,.btn{transition:none}
+}
+/* ===== JDC-BASE v1 · FIN ===== */
+/* ===== Estilos propios de la página ===== */
+.panel{display:flex;flex-direction:column}
+.btn.lgx{padding:11px 20px;font-size:var(--fs-ui)}
+.hero{padding:72px 0 30px}
+.eyebrow{font:600 var(--fs-label) var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--text-faint)}
+h1{font-size:var(--fs-h1);line-height:1.12;font-weight:800;margin:14px 0 14px;letter-spacing:-.01em;max-width:960px}
+h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:var(--fs-lead);color:var(--text-dim);max-width:820px;margin:0}
+.by{margin:18px 0 0;font-size:var(--fs-ui);color:var(--text-dim)}
+.by b{color:var(--text)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{border:1px solid var(--line);background:var(--panel);border-radius:var(--r-pill);padding:5px 12px;font:600 var(--fs-small) var(--mono);color:var(--text-dim)}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+section{padding:40px 0 6px;}
+.panel::before{content:"";position:absolute;inset:0;background:radial-gradient(300px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--grad-a) 8%,transparent),transparent 70%);opacity:0;transition:opacity .45s;pointer-events:none}
+.panel:hover::before{opacity:1}
+.panel.au{border-top:3px solid var(--gold)}
+.panel h3{margin:0 0 8px;font-size:var(--fs-h3);font-weight:700}
+.panel p,.panel li{color:var(--text-dim);font-size:var(--fs-body);margin:0}
+.panel ul{margin:0;padding-left:18px}
+.panel li+li{margin-top:8px}
+.panel p+p{margin-top:12px}
+.rot{font:600 var(--fs-label) var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--text-faint);display:block;margin-bottom:10px}
+.ficha{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 14px;font-size:var(--fs-ui)}
+.ficha dt{font:600 var(--fs-label) var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--text-faint);padding-top:2px}
+.ficha dd{margin:0;color:var(--text)}
+.tg{display:inline-block;align-self:flex-start;font:600 var(--fs-label) var(--mono);letter-spacing:.08em;text-transform:uppercase;border-radius:var(--r-pill);padding:3px 10px;margin-bottom:12px;border:1px solid var(--line-strong);color:var(--text-dim)}
+.tg.h{border-color:color-mix(in srgb,var(--mint) 55%,transparent);color:var(--mint)}
+.tg.i{border-color:color-mix(in srgb,var(--grad-a) 55%,transparent);color:var(--grad-a)}
+.tg.e{border-color:color-mix(in srgb,var(--red) 60%,transparent);color:var(--red)}
+.hz .num{font:700 var(--fs-ui) var(--mono);color:var(--gold);margin-bottom:6px}
+.tw{overflow-x:auto;margin-top:14px}
+table.vg{width:100%;border-collapse:collapse;font-size:var(--fs-ui)}
+table.vg th{font:600 var(--fs-label) var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--text-faint);text-align:left;padding:8px 10px;border-bottom:1px solid var(--line-strong)}
+table.vg td{padding:12px 10px;border-bottom:1px solid var(--line);color:var(--text-dim);vertical-align:top}
+table.vg td:first-child{width:150px}
+table.vg tr:last-child td{border-bottom:none}
+.vnote{font-size:var(--fs-ui);color:var(--text-faint);margin-top:14px}
+.cta-box{align-items:flex-start}
+.cta-box .btn{margin-top:auto}
+.cta-box p{margin-bottom:18px}
+@media (max-width:900px){h1{font-size:var(--fs-display)}.hero{padding:44px 0 20px}table.vg td:first-child{width:auto}}
+@media (prefers-reduced-motion:reduce){.panel::before{transition:none}}
+</style></head>
+<body class="theme-dark">
+<div id="prog" class="scroll-progress"></div><canvas id="bg" class="particles-bg" aria-hidden="true"></canvas>
+<nav class="topnav"><div class="topnav-inner"><a class="brand-block" href="https://jdc-portafolio.vercel.app" aria-label="Portafolio de Juan David Cano" data-i18n-attr="aria-label:nav.home"><span class="brand-mark" aria-hidden="true"><span class="ring"></span><span class="core"></span><span class="orbit"><i></i></span></span><span class="brand-name" data-i18n="nav.serie">Cuadernos de Investigación Sectorial</span></a><div class="nav-right"><div class="nav-links" id="navLinks"><a data-i18n="nav.res" href="#resumen">Resumen</a><a data-i18n="nav.hal" href="#hallazgos">Hallazgos</a><a data-i18n="nav.met" href="#metodo">Método</a><a data-i18n="nav.vig" href="#vigencia">Vigencia</a><a data-i18n="nav.inf" href="#informe">Informe</a></div><div class="lang-toggle" id="langToggle" role="group" aria-label="Idioma" data-i18n-attr="aria-label:nav.idioma"><button data-lang="es" class="active" lang="es" aria-pressed="true">ES</button><button data-lang="en" lang="en" aria-pressed="false">EN</button></div><button class="theme-toggle" id="tema" type="button" aria-label="Cambiar tema claro u oscuro" data-i18n-attr="aria-label:nav.tema.aria">☀</button><button class="nav-burger" id="navBurger" type="button" aria-label="Menú" aria-expanded="false" aria-controls="navLinks"><span></span></button></div></div></nav><main class="wrap">
+<header class="hero">
+<span class="eyebrow" data-i18n="hero.eyebrow">Documento de trabajo N.º 04 · Investigación empírica</span>
+<h1 data-i18n-html="hero.h1">¿Qué tan <em>pronosticables</em> son las ventas minoristas en Colombia?</h1>
+<p class="lead" data-i18n="hero.lead">Una evaluación fuera de muestra, con 117 orígenes móviles, del índice real del comercio minorista del DANE: cinco métodos de pronóstico, tres horizontes y el calendario colombiano.</p>
+<p class="by"><span data-i18n="hero.by">Autor:</span> <b>Juan David Cano</b></p>
+<div class="chips">
+<span class="chip" data-i18n="chip.0">Corte de información: noviembre de 2026</span>
+<span class="chip" data-i18n="chip.1">Colombia</span>
+<span class="chip" data-i18n="chip.2">Series de tiempo</span>
+<span class="chip" data-i18n="chip.3">Datos públicos del DANE</span>
+<span class="chip" data-i18n="chip.4">Informe en español</span>
+</div><div class="ctas">
+<a class="btn primary lgx" data-i18n="cta.pdf" href="informe-04-pronostico-comercio-minorista.pdf" download>↓ Descargar informe (PDF, español)</a>
+<a class="btn lgx" data-i18n="cta.hal" href="#hallazgos">Ver hallazgos</a>
+</div></header>
+<section id="resumen"><div class="sec-head" style="--sec-accent:var(--gold)"><span class="sec-num">01 —</span><h2 class="sec-title" data-i18n="s1.t">Resumen</h2></div>
+<div class="grid"><article class="panel c-8 reveal"><span class="rot" data-i18n="res.rot">Resumen</span>
+<p data-i18n="res.p0">El estudio evalúa qué tan pronosticables son las ventas minoristas colombianas con el índice real del comercio minorista sin combustibles ni vehículos de la Encuesta Mensual de Comercio del DANE (enero de 2013 a septiembre de 2026). Con validación de origen móvil y 117 orígenes, compara el ingenuo estacional —repetir el mismo mes del año anterior— con suavizamiento exponencial, un SARIMA, una regresión con calendario colombiano y una combinación simple.</p>
+<p data-i18n="res.p1">Fuera de la pandemia, a un mes los modelos se equivocan en promedio entre 2,2 % y 2,6 %, frente a 6,2 % del ingenuo estacional, y la diferencia es significativa; a tres meses ocurre lo mismo. A doce meses, en cambio, ningún modelo supera al ingenuo de forma significativa: todos rondan un error de 6,2 % a 6,7 %. El ingenuo pierde a corto plazo porque ignora el crecimiento de la serie, no porque falle la estacionalidad.</p>
+<p data-i18n="res.p2">Del calendario colombiano, solo los días sin IVA tienen un efecto significativo en el agregado: +5,6 % por día y +32,7 % en electrodomésticos, sin efecto en alimentos. La pandemia elevó el error a un mes de 2,3 % a 3,3 %, con un máximo de 46 % en abril de 2020.</p>
+</article><aside class="panel au c-4 reveal"><span class="rot" data-i18n="fi.rot">Ficha técnica</span><dl class="ficha">
+<dt data-i18n="fi.k0">Documento</dt><dd data-i18n="fi.v0">Documento de trabajo N.º 04</dd>
+<dt data-i18n="fi.k1">Corte</dt><dd data-i18n="fi.v1">Noviembre de 2026</dd>
+<dt data-i18n="fi.k2">Datos</dt><dd data-i18n="fi.v2">EMC del DANE, índices reales empalmados, enero de 2013 a septiembre de 2026</dd>
+<dt data-i18n="fi.k3">Naturaleza</dt><dd data-i18n="fi.v3">Evaluación de pronósticos fuera de muestra</dd>
+<dt data-i18n="fi.k4">Extensión</dt><dd data-i18n="fi.v4">6 páginas</dd>
+<dt data-i18n="fi.k5">Idioma</dt><dd data-i18n="fi.v5">Español, con resumen en inglés</dd>
+<dt data-i18n="fi.k6">JEL</dt><dd data-i18n="fi.v6">C53 · C22 · E21 · L81</dd>
+<dt data-i18n="fi.k7">Temas</dt><dd data-i18n="fi.v7">Pronóstico · comercio minorista · estacionalidad · efectos calendario · evaluación fuera de muestra</dd>
+</dl></aside></div></section>
+<section id="hallazgos"><div class="sec-head" style="--sec-accent:var(--gold)"><span class="sec-num">02 —</span><h2 class="sec-title" data-i18n="s2.t">Hallazgos clave</h2></div>
+<div class="grid">
+<article class="panel hz c-4 reveal"><span class="num">01</span>
+<span class="tg h" data-i18n="tg.h">Hecho verificado</span>
+<h3 data-i18n="hz.t0">A corto plazo, el error es pequeño</h3><p data-i18n="hz.d0">Fuera de la pandemia, los modelos se equivocan en promedio entre 2,2 % y 2,6 % a un mes y entre 2,7 % y 3,2 % a tres meses.</p></article>
+<article class="panel hz c-4 reveal"><span class="num">02</span>
+<span class="tg h" data-i18n="tg.h">Hecho verificado</span>
+<h3 data-i18n="hz.t1">A doce meses, lo simple empata</h3><p data-i18n="hz.d1">Ningún modelo supera al ingenuo estacional de forma significativa: todos rondan un error de 6,2 % a 6,7 %.</p></article>
+<article class="panel hz c-4 reveal"><span class="num">03</span>
+<span class="tg i" data-i18n="tg.i">Inferencia</span>
+<h3 data-i18n="hz.t2">El ingenuo falla por el nivel, no por la estacionalidad</h3><p data-i18n="hz.d2">Al repetir el año anterior, subestima las ventas 4,8 % en promedio: ignora el crecimiento, cercano a 5 % anual. La estacionalidad explica casi toda la variación.</p></article>
+<article class="panel hz c-6 reveal"><span class="num">04</span>
+<span class="tg h" data-i18n="tg.h">Hecho verificado</span>
+<h3 data-i18n="hz.t3">Los días sin IVA mueven los durables</h3><p data-i18n="hz.d3">Cada día sin IVA eleva las ventas del mes 5,6 % en el total y 32,7 % en electrodomésticos; en alimentos no tiene efecto.</p></article>
+<article class="panel hz c-6 reveal"><span class="num">05</span>
+<span class="tg i" data-i18n="tg.i">Inferencia</span>
+<h3 data-i18n="hz.t4">El presupuesto anual se planea con rangos</h3><p data-i18n="hz.d4">Con errores de 6 % a 7 % a doce meses para cualquier método, una cifra puntual de ventas anuales transmite más precisión de la que existe.</p></article>
+</div>
+<p class="vnote" data-i18n="hz.nota">La etiqueta indica cómo clasifica el propio informe cada afirmación: hecho verificado en fuente primaria o inferencia del análisis.</p>
+</section>
+<section id="metodo"><div class="sec-head" style="--sec-accent:var(--gold)"><span class="sec-num">03 —</span><h2 class="sec-title" data-i18n="s3.t">Cómo se hizo</h2></div>
+<div class="grid"><article class="panel c-12 reveal"><ul>
+<li data-i18n="me.0">Datos públicos del DANE: anexo de índices empalmados de la Encuesta Mensual de Comercio, publicado el 13 de noviembre de 2026. Serie principal: comercio minorista real sin combustibles ni vehículos; como robustez, el total sin vehículos y tres líneas de mercancía.</li>
+<li data-i18n="me.1">Evaluación fuera de muestra con origen móvil: cada modelo se reestima en 117 orígenes, de diciembre de 2016 a agosto de 2026, y pronostica a uno, tres y doce meses. Métrica principal: MASE; significancia con la prueba de Diebold-Mariano corregida por Harvey, Leybourne y Newbold.</li>
+<li data-i18n="me.2">El calendario colombiano se construye desde las normas: festivos de la Ley 51 de 1983, Semana Santa, días sin IVA por decreto y aislamiento por COVID-19. Cada afirmación se clasifica como hecho verificado, dato declarado o inferencia del análisis.</li>
+<li data-i18n="me.3">Limitaciones: los datos son revisados, no en tiempo real; la serie une dos encuestas con coberturas distintas; a doce meses la prueba tiene poca potencia, y no se encontró un estudio previo de pronóstico de la EMC con el cual comparar.</li>
+</ul></article></div></section>
+<section id="vigencia"><div class="sec-head" style="--sec-accent:var(--gold)"><span class="sec-num">04 —</span><h2 class="sec-title" data-i18n="s4.t">Nota de vigencia y fe de erratas</h2></div>
+<div class="grid"><article class="panel c-12 reveal">
+<p data-i18n="vg.intro">El informe tiene corte de información en noviembre de 2026 y se publica el mismo mes, así que no tiene erratas conocidas. Esto es lo que conviene saber para leer sus cifras.</p>
+<div class="tw"><table class="vg"><thead><tr><th data-i18n="vg.h1" scope="col">Tipo</th><th data-i18n="vg.h2" scope="col">Detalle</th></tr></thead><tbody>
+<tr><td><span class="tg" data-i18n="vg.a">Actualización</span></td><td data-i18n="vg.r0">El DANE publica un nuevo dato cada mes y revisa la serie histórica. Los resultados corresponden al anexo publicado el 13 de noviembre de 2026 (datos hasta septiembre de 2026).</td></tr>
+<tr><td><span class="tg" data-i18n="vg.c">Aclaración</span></td><td data-i18n="vg.r1">La evaluación es pseudo-fuera de muestra: usa datos ya revisados, no las cifras provisionales que tenía un pronosticador en cada momento.</td></tr>
+<tr><td><span class="tg" data-i18n="vg.c">Aclaración</span></td><td data-i18n="vg.r2">«No significativo» a doce meses no significa que los métodos sean iguales: significa que con 84 pronósticos superpuestos no se puede afirmar una mejora.</td></tr>
+</tbody></table></div>
+<p class="vnote" data-i18n="vg.fuentes">Fuentes de la revisión: anexo de índices empalmados de la EMC (DANE, 13 de noviembre de 2026) y metodología general de la EMC (2023).</p>
+</article></div></section>
+<section id="informe"><div class="sec-head" style="--sec-accent:var(--gold)"><span class="sec-num">05 —</span><h2 class="sec-title" data-i18n="s5.t">Informe completo</h2></div>
+<div class="grid"><article class="panel au cta-box c-12 reveal">
+<h3 data-i18n="inf.t">¿Qué tan pronosticables son las ventas minoristas en Colombia?</h3>
+<p data-i18n="inf.p">Documento completo en español: literatura de evaluación de pronósticos, datos y calendario colombiano, modelos, diseño de evaluación, resultados por horizonte, efectos calendario, robustez y nota de incertidumbre técnica. Incluye resumen en inglés y anexo de reproducibilidad.</p>
+<a class="btn primary lgx" data-i18n="inf.btn" href="informe-04-pronostico-comercio-minorista.pdf" download>↓ Descargar PDF · español · 6 páginas · 28 KB</a>
+</article></div></section>
+</main>
+<footer class="site-foot">Juan David Cano · <span data-i18n="ft.serie">Cuadernos de Investigación Sectorial</span> · © 2026 · <span data-i18n="ft.der">Todos los derechos reservados</span> · <a href="https://jdc-portafolio.vercel.app" data-i18n="ft.volver">← Volver al portafolio</a></footer>
+<script>
+const I18N={"es": {"meta.title": "¿Qué tan pronosticables son las ventas minoristas en Colombia? · Cuadernos de Investigación Sectorial", "meta.desc": "Estudio empírico con la Encuesta Mensual de Comercio del DANE: cuánto se equivoca un pronóstico de ventas minoristas a uno, tres y doce meses, si los modelos estadísticos le ganan a repetir el mismo mes del año anterior y qué efectos del calendario colombiano conviene modelar.", "nav.home": "Portafolio de Juan David Cano", "nav.serie": "Cuadernos de Investigación Sectorial", "nav.res": "Resumen", "nav.hal": "Hallazgos", "nav.met": "Método", "nav.vig": "Vigencia", "nav.inf": "Informe", "nav.idioma": "Idioma", "nav.tema.aria": "Cambiar tema claro u oscuro", "nav.tema": "◐ Tema", "hero.eyebrow": "Documento de trabajo N.º 04 · Investigación empírica", "hero.h1": "¿Qué tan <em>pronosticables</em> son las ventas minoristas en Colombia?", "hero.lead": "Una evaluación fuera de muestra, con 117 orígenes móviles, del índice real del comercio minorista del DANE: cinco métodos de pronóstico, tres horizontes y el calendario colombiano.", "hero.by": "Autor:", "chip.0": "Corte de información: noviembre de 2026", "chip.1": "Colombia", "chip.2": "Series de tiempo", "chip.3": "Datos públicos del DANE", "chip.4": "Informe en español", "cta.pdf": "↓ Descargar informe (PDF, español)", "cta.hal": "Ver hallazgos", "s1.t": "Resumen", "res.rot": "Resumen", "res.p0": "El estudio evalúa qué tan pronosticables son las ventas minoristas colombianas con el índice real del comercio minorista sin combustibles ni vehículos de la Encuesta Mensual de Comercio del DANE (enero de 2013 a septiembre de 2026). Con validación de origen móvil y 117 orígenes, compara el ingenuo estacional —repetir el mismo mes del año anterior— con suavizamiento exponencial, un SARIMA, una regresión con calendario colombiano y una combinación simple.", "res.p1": "Fuera de la pandemia, a un mes los modelos se equivocan en promedio entre 2,2 % y 2,6 %, frente a 6,2 % del ingenuo estacional, y la diferencia es significativa; a tres meses ocurre lo mismo. A doce meses, en cambio, ningún modelo supera al ingenuo de forma significativa: todos rondan un error de 6,2 % a 6,7 %. El ingenuo pierde a corto plazo porque ignora el crecimiento de la serie, no porque falle la estacionalidad.", "res.p2": "Del calendario colombiano, solo los días sin IVA tienen un efecto significativo en el agregado: +5,6 % por día y +32,7 % en electrodomésticos, sin efecto en alimentos. La pandemia elevó el error a un mes de 2,3 % a 3,3 %, con un máximo de 46 % en abril de 2020.", "fi.rot": "Ficha técnica", "fi.k0": "Documento", "fi.v0": "Documento de trabajo N.º 04", "fi.k1": "Corte", "fi.v1": "Noviembre de 2026", "fi.k2": "Datos", "fi.v2": "EMC del DANE, índices reales empalmados, enero de 2013 a septiembre de 2026", "fi.k3": "Naturaleza", "fi.v3": "Evaluación de pronósticos fuera de muestra", "fi.k4": "Extensión", "fi.v4": "6 páginas", "fi.k5": "Idioma", "fi.v5": "Español, con resumen en inglés", "fi.k6": "JEL", "fi.v6": "C53 · C22 · E21 · L81", "fi.k7": "Temas", "fi.v7": "Pronóstico · comercio minorista · estacionalidad · efectos calendario · evaluación fuera de muestra", "s2.t": "Hallazgos clave", "tg.h": "Hecho verificado", "tg.i": "Inferencia", "hz.t0": "A corto plazo, el error es pequeño", "hz.d0": "Fuera de la pandemia, los modelos se equivocan en promedio entre 2,2 % y 2,6 % a un mes y entre 2,7 % y 3,2 % a tres meses.", "hz.t1": "A doce meses, lo simple empata", "hz.d1": "Ningún modelo supera al ingenuo estacional de forma significativa: todos rondan un error de 6,2 % a 6,7 %.", "hz.t2": "El ingenuo falla por el nivel, no por la estacionalidad", "hz.d2": "Al repetir el año anterior, subestima las ventas 4,8 % en promedio: ignora el crecimiento, cercano a 5 % anual. La estacionalidad explica casi toda la variación.", "hz.t3": "Los días sin IVA mueven los durables", "hz.d3": "Cada día sin IVA eleva las ventas del mes 5,6 % en el total y 32,7 % en electrodomésticos; en alimentos no tiene efecto.", "hz.t4": "El presupuesto anual se planea con rangos", "hz.d4": "Con errores de 6 % a 7 % a doce meses para cualquier método, una cifra puntual de ventas anuales transmite más precisión de la que existe.", "hz.nota": "La etiqueta indica cómo clasifica el propio informe cada afirmación: hecho verificado en fuente primaria o inferencia del análisis.", "s3.t": "Cómo se hizo", "me.0": "Datos públicos del DANE: anexo de índices empalmados de la Encuesta Mensual de Comercio, publicado el 13 de noviembre de 2026. Serie principal: comercio minorista real sin combustibles ni vehículos; como robustez, el total sin vehículos y tres líneas de mercancía.", "me.1": "Evaluación fuera de muestra con origen móvil: cada modelo se reestima en 117 orígenes, de diciembre de 2016 a agosto de 2026, y pronostica a uno, tres y doce meses. Métrica principal: MASE; significancia con la prueba de Diebold-Mariano corregida por Harvey, Leybourne y Newbold.", "me.2": "El calendario colombiano se construye desde las normas: festivos de la Ley 51 de 1983, Semana Santa, días sin IVA por decreto y aislamiento por COVID-19. Cada afirmación se clasifica como hecho verificado, dato declarado o inferencia del análisis.", "me.3": "Limitaciones: los datos son revisados, no en tiempo real; la serie une dos encuestas con coberturas distintas; a doce meses la prueba tiene poca potencia, y no se encontró un estudio previo de pronóstico de la EMC con el cual comparar.", "s4.t": "Nota de vigencia y fe de erratas", "vg.e": "Errata", "vg.a": "Actualización", "vg.c": "Aclaración", "vg.intro": "El informe tiene corte de información en noviembre de 2026 y se publica el mismo mes, así que no tiene erratas conocidas. Esto es lo que conviene saber para leer sus cifras.", "vg.h1": "Tipo", "vg.h2": "Detalle", "vg.r0": "El DANE publica un nuevo dato cada mes y revisa la serie histórica. Los resultados corresponden al anexo publicado el 13 de noviembre de 2026 (datos hasta septiembre de 2026).", "vg.r1": "La evaluación es pseudo-fuera de muestra: usa datos ya revisados, no las cifras provisionales que tenía un pronosticador en cada momento.", "vg.r2": "«No significativo» a doce meses no significa que los métodos sean iguales: significa que con 84 pronósticos superpuestos no se puede afirmar una mejora.", "vg.fuentes": "Fuentes de la revisión: anexo de índices empalmados de la EMC (DANE, 13 de noviembre de 2026) y metodología general de la EMC (2023).", "s5.t": "Informe completo", "inf.t": "¿Qué tan pronosticables son las ventas minoristas en Colombia?", "inf.p": "Documento completo en español: literatura de evaluación de pronósticos, datos y calendario colombiano, modelos, diseño de evaluación, resultados por horizonte, efectos calendario, robustez y nota de incertidumbre técnica. Incluye resumen en inglés y anexo de reproducibilidad.", "inf.btn": "↓ Descargar PDF · español · 6 páginas · 28 KB", "ft.serie": "Cuadernos de Investigación Sectorial", "ft.der": "Todos los derechos reservados", "ft.volver": "← Volver al portafolio"}, "en": {"meta.title": "How forecastable is Colombian retail trade? · Sector Research Papers", "meta.desc": "Empirical study using DANE's Monthly Trade Survey: how wrong a retail sales forecast is at one, three and twelve months, whether statistical models beat repeating the same month of the previous year, and which Colombian calendar effects are worth modeling.", "nav.home": "Juan David Cano's portfolio", "nav.serie": "Sector Research Papers", "nav.res": "Summary", "nav.hal": "Findings", "nav.met": "Method", "nav.vig": "Updates", "nav.inf": "Report", "nav.idioma": "Language", "nav.tema.aria": "Switch light or dark theme", "nav.tema": "◐ Theme", "hero.eyebrow": "Working paper No. 04 · Empirical study", "hero.h1": "How <em>forecastable</em> is Colombian retail trade?", "hero.lead": "An out-of-sample evaluation, with 117 rolling origins, of DANE's real retail trade index: five forecasting methods, three horizons and the Colombian calendar.", "hero.by": "Author:", "chip.0": "Information cut-off: November 2026", "chip.1": "Colombia", "chip.2": "Time series", "chip.3": "Public DANE data", "chip.4": "Report in Spanish", "cta.pdf": "↓ Download report (PDF, Spanish)", "cta.hal": "See findings", "s1.t": "Summary", "res.rot": "Summary", "res.p0": "The study assesses how forecastable Colombian retail sales are, using the real retail trade index excluding fuel and vehicles from DANE's Monthly Trade Survey (January 2013 to September 2026). With rolling-origin validation over 117 origins, it compares the seasonal naive method (repeating the same month of the previous year) with exponential smoothing, a SARIMA model, a regression with Colombian calendar effects and a simple combination.", "res.p1": "Outside the pandemic, one-month-ahead model errors average 2.2% to 2.6%, versus 6.2% for the seasonal naive, a significant difference; the same holds at three months. At twelve months, however, no model significantly beats the naive: all sit around 6.2% to 6.7%. The naive loses in the short run because it ignores the series' growth, not because seasonality fails.", "res.p2": "Of the Colombian calendar effects, only VAT-free days are significant in the aggregate: +5.6% per day and +32.7% for household appliances, with no effect on food. The pandemic raised the one-month error from 2.3% to 3.3%, peaking at 46% in April 2020.", "fi.rot": "Fact sheet", "fi.k0": "Paper", "fi.v0": "Working paper No. 04", "fi.k1": "Cut-off", "fi.v1": "November 2026", "fi.k2": "Data", "fi.v2": "DANE Monthly Trade Survey, spliced real indices, January 2013 to September 2026", "fi.k3": "Type", "fi.v3": "Out-of-sample forecast evaluation", "fi.k4": "Length", "fi.v4": "6 pages", "fi.k5": "Language", "fi.v5": "Spanish, with an English abstract", "fi.k6": "JEL", "fi.v6": "C53 · C22 · E21 · L81", "fi.k7": "Topics", "fi.v7": "Forecasting · retail trade · seasonality · calendar effects · out-of-sample evaluation", "s2.t": "Key findings", "tg.h": "Verified fact", "tg.i": "Inference", "hz.t0": "Short-run errors are small", "hz.d0": "Outside the pandemic, models miss by 2.2% to 2.6% on average at one month and by 2.7% to 3.2% at three months.", "hz.t1": "At twelve months, simple ties", "hz.d1": "No model significantly beats the seasonal naive: all sit around a 6.2% to 6.7% error.", "hz.t2": "The naive misses the level, not the seasonality", "hz.d2": "By repeating last year, it underestimates sales by 4.8% on average: it ignores growth of about 5% a year. Seasonality explains almost all of the variation.", "hz.t3": "VAT-free days move durables", "hz.d3": "Each VAT-free day lifts monthly sales by 5.6% overall and by 32.7% for household appliances; it has no effect on food.", "hz.t4": "Annual budgets need ranges", "hz.d4": "With 6% to 7% twelve-month errors for any method, a single annual sales figure conveys more precision than exists.", "hz.nota": "Each label reflects how the report itself classifies the statement: a fact verified in a primary source, or an inference from the analysis.", "s3.t": "How it was done", "me.0": "Public DANE data: the spliced-index annex of the Monthly Trade Survey, published on November 13, 2026. Main series: real retail trade excluding fuel and vehicles; for robustness, the total excluding vehicles and three merchandise lines.", "me.1": "Out-of-sample rolling-origin evaluation: each model is re-estimated at 117 origins, from December 2016 to August 2026, and forecasts one, three and twelve months ahead. Main metric: MASE; significance via the Diebold-Mariano test with the Harvey-Leybourne-Newbold correction.", "me.2": "The Colombian calendar is built from legislation: holidays under Law 51 of 1983, Holy Week, VAT-free days by decree and the COVID-19 lockdown. Each statement is classified as a verified fact, a reported figure or an inference from the analysis.", "me.3": "Limitations: the data are revised, not real-time; the series splices two surveys with different coverage; the test has little power at twelve months; and no prior forecasting study of the survey was found for comparison.", "s4.t": "Update note and errata", "vg.e": "Erratum", "vg.a": "Update", "vg.c": "Clarification", "vg.intro": "The report's information cut-off is November 2026 and it was published the same month, so there is no known errata. This is what to keep in mind when reading its figures.", "vg.h1": "Type", "vg.h2": "Detail", "vg.r0": "DANE publishes a new data point every month and revises the historical series. The results correspond to the annex published on November 13, 2026 (data through September 2026).", "vg.r1": "The evaluation is pseudo-out-of-sample: it uses revised data, not the provisional figures a forecaster had at each point in time.", "vg.r2": "\"Not significant\" at twelve months does not mean the methods are equal: it means that 84 overlapping forecasts cannot establish an improvement.", "vg.fuentes": "Sources for this review: EMC spliced-index annex (DANE, November 13, 2026) and the EMC general methodology (2023).", "s5.t": "Full report", "inf.t": "How forecastable is Colombian retail trade?", "inf.p": "Full paper in Spanish: forecast-evaluation literature, data and the Colombian calendar, models, evaluation design, results by horizon, calendar effects, robustness and a technical uncertainty note. Includes an English abstract and a reproducibility annex.", "inf.btn": "↓ Download PDF · Spanish · 6 pages · 28 KB", "ft.serie": "Sector Research Papers", "ft.der": "All rights reserved", "ft.volver": "← Back to portfolio"}};
+
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+function setLang(l){const D=I18N[l]||I18N.es;document.documentElement.lang=l;
+document.querySelectorAll('[data-i18n]').forEach(e=>{const v=D[e.dataset.i18n];if(v!=null)e.textContent=v});
+document.querySelectorAll('[data-i18n-html]').forEach(e=>{const v=D[e.dataset.i18nHtml];if(v!=null)e.innerHTML=v});
+document.querySelectorAll('[data-i18n-attr]').forEach(e=>e.dataset.i18nAttr.split(';').forEach(p=>{const[a,k]=p.split(':');if(D[k]!=null)e.setAttribute(a,D[k])}));
+document.querySelectorAll('#langToggle button').forEach(b=>{const on=b.dataset.lang===l;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on)})}
+const L0=(()=>{let q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+if(q==='es'||q==='en'){store.set('jdc-lang',q);return q}const s=store.get('jdc-lang');if(s==='es'||s==='en')return s;
+return /^en\b/i.test(navigator.language||'')?'en':'es'})();
+setLang(L0);
+document.getElementById('langToggle').addEventListener('click',e=>{const b=e.target.closest('button[data-lang]');if(!b)return;store.set('jdc-lang',b.dataset.lang);setLang(b.dataset.lang)});
+if(store.get('jdc-theme')==='light'){document.body.classList.remove('theme-dark');document.getElementById('tema').textContent='🌙'}
+document.getElementById('tema').onclick=()=>{const d=document.body.classList.toggle('theme-dark');store.set('jdc-theme',d?'dark':'light');document.getElementById('tema').textContent=d?'☀':'🌙'};
+const nb=document.getElementById('navBurger'),nl=document.getElementById('navLinks');if(nb&&nl){nb.onclick=()=>{const o=nl.classList.toggle('open');nb.setAttribute('aria-expanded',o)};nl.addEventListener('click',e=>{if(e.target.closest('a')){nl.classList.remove('open');nb.setAttribute('aria-expanded',false)}})}
+const pr=document.getElementById('prog');addEventListener('scroll',()=>{const h=document.documentElement;const m=h.scrollHeight-h.clientHeight;pr.style.width=(m>0?h.scrollTop/m*100:0)+'%'},{passive:true});
+const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const io=('IntersectionObserver' in window&&!red)?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{rootMargin:'0px 0px -40px 0px'}):null;
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%6)*70+'ms';io?io.observe(el):el.classList.add('visible')});
+document.querySelectorAll('.panel').forEach(p=>p.addEventListener('pointermove',e=>{const r=p.getBoundingClientRect();p.style.setProperty('--mx',(e.clientX-r.left)+'px');p.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+if(!red)addEventListener('pointermove',e=>{document.body.style.setProperty('--mx',e.clientX+'px');document.body.style.setProperty('--my',e.clientY+'px')},{passive:true});
+const cv=document.getElementById('bg'),cx=cv.getContext('2d');let P=[],W,H,M={x:-999,y:-999};
+function rs(){W=cv.width=innerWidth;H=cv.height=innerHeight;P=Array.from({length:Math.min(60,Math.round(W/24))},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25}))}
+rs();addEventListener('resize',rs);addEventListener('pointermove',e=>{M.x=e.clientX;M.y=e.clientY},{passive:true});
+function fr(){cx.clearRect(0,0,W,H);const c=getComputedStyle(document.body).getPropertyValue('--grad-a').trim()||'#8FA8FF';cx.fillStyle=c;cx.strokeStyle=c;
+for(const p of P){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;const dm=Math.hypot(p.x-M.x,p.y-M.y);cx.globalAlpha=dm<140?.6:.35;cx.beginPath();cx.arc(p.x,p.y,1.4,0,7);cx.fill()}
+for(let i=0;i<P.length;i++)for(let j=i+1;j<P.length;j++){const d=Math.hypot(P[i].x-P[j].x,P[i].y-P[j].y);if(d<120){cx.globalAlpha=(1-d/120)*.12;cx.beginPath();cx.moveTo(P[i].x,P[i].y);cx.lineTo(P[j].x,P[j].y);cx.stroke()}}
+if(!red)requestAnimationFrame(fr)}fr();
+</script></body></html>

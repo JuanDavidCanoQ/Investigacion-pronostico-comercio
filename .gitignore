@@ -1,0 +1,9 @@
+# Lista blanca exacta (frente R5, 2026-11-21). Todo lo demás se ignora.
+# Nunca: _generador/, tarjetas-investigacion.js, Investigaciones/, antecedentes/, estandar-visual/.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/index.html
+!/informe-04-pronostico-comercio-minorista.pdf
+!/vercel.json
