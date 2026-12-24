@@ -1,5 +1,4 @@
-# Lista blanca exacta (frente R5, 2026-11-21). Todo lo demás se ignora.
-# Nunca: _generador/, tarjetas-investigacion.js, Investigaciones/, antecedentes/, estandar-visual/.
+# Lista blanca: se ignora todo salvo los archivos listados. Un archivo nuevo se agrega aqui a proposito.
 /*
 !/.gitignore
 !/LICENSE
